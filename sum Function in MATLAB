@@ -1,0 +1,48 @@
+
+	Trial License -- for use to evaluate programs for possible purchase as an end-user only.
+
+>> %MATLAB script to demonstrate the use of the SUM function
+>> 
+>> A = [1 2 3 4; 4 5 6 7; 7 8 9 10; 11 12 13 14 ] ;
+>> 
+>> %section 1 : Total some of all elements in the matrix 
+>> 
+>> total_sum = sum (A,'all') 
+
+total_sum =
+
+   116
+
+>> column_sum = sum ('A') ;
+>> column_sum =sum(A)
+
+column_sum = 1×4
+     23     27     31     35
+
+>> row_sum = sum (A,2)
+
+row_sum = 4×1
+     10
+     22
+     34
+     50
+
+>> 
+>> column_sum = sum (A(:,2))
+
+column_sum =
+
+    27
+
+>> row_sum = sum (A(2,:))
+
+row_sum =
+
+    22
+
+>> selected_rows_sum = sum (A([1,3] , :))
+
+selected_rows_sum = 1×4
+     8     10     12     14
+
+>> 
